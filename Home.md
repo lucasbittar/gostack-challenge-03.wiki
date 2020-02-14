@@ -28,21 +28,3 @@ Once yarn is running, all of the requests should point to: http://localhost:3333
 ### Description ###
 Final steps for the development of a fake logistics company app called FastFeet.
 
-Tools and technologies used on this project:
-
-- Javascript ES6
-- Node.JS
-- Express
-- Sucrase + Nodemon
-- Sequelize
-- PostgreSQL
-- Multer
-- Date-fns
-
-### [Routes](https://github.com/lucasbittar/gostask-challenge-03/wiki/Routes) ###
-
-### Tips ###
-I highly recommend using [Insomnia](https://insomnia.rest/) app to play around with the requests in a simple and straight-forward UI.
-
-Thanks for checking this project out! Cheers!
-

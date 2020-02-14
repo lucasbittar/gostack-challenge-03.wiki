@@ -28,3 +28,8 @@ Once yarn is running, all of the requests should point to: http://localhost:3333
 ### Description ###
 Final steps for the development of a fake logistics company app called FastFeet.
 
+### Direct Links ###
+
+#### [Routes](https://github.com/lucasbittar/gostask-challenge-03/wiki/Routes) ####
+#### [Emails](https://github.com/lucasbittar/gostask-challenge-03/wiki/Emails) ####
+
